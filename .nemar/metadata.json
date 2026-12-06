@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for \"The error-related negativity and error-related temporal binding: Different predictors of task performance?\"",
-  "description": "Raw continuous scalp EEG recordings from 37 undergraduate participants performing a modified Eriksen Flanker task combined with action-outcome temporal interval estimation. The data were collected at McMaster University to examine the error-related negativity and error-related temporal binding as predictors of task performance. Seven of the 37 recruited participants were excluded during later data processing in the published analysis (30 retained), but all 37 raw recordings are included here. Recordings were converted from Neuroscan Curry format to BIDS BrainVision format.",
-  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuroscan Quik-Cap (36 EEG channels including mastoids, 1 horizontal EOG, 1 trigger channel), with an online reference near Cz, impedances below 15 kOhm, and no online filters. Participants completed 360 flanker trials in 10 blocks, with 200, 500, or 800 ms delays before colored feedback.",
+  "description": "Raw continuous scalp EEG recordings from 37 undergraduate participants performing a modified Eriksen Flanker task combined with action-outcome temporal interval estimation. The data were collected at McMaster University and accompany the article by Jenkins & Obhi (Neuropsychologia), which examines whether the error-related negativity and error-related temporal binding are different predictors of task performance. Recordings were converted from Neuroscan Curry format to BIDS BrainVision format.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuroscan Quik-Cap. The 38 recorded channels were 34 scalp channels, 2 mastoids, 1 horizontal EOG and 1 trigger channel. The online reference was near Cz, impedances were below 15 kΩ, and no online filters were applied. Participants completed 360 flanker trials in 10 blocks, with feedback delays of 200, 500 or 800 ms after the response. The original Neuroscan .cnt files were converted losslessly to float32 BrainVision files with no filtering, downsampling or re-referencing.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,7 +75,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "cec4e25d9ecaac7945bdd3bc4fbc9af7fc93de06d3f47c6d9cb4fa50a20d0c65"
+  "source_hash": "523848f4e1df647dda50c87c21b66afa649dc1bc76e94d61e05198b86648cda5"
 }
