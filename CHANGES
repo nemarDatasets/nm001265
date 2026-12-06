@@ -1,2 +1,6 @@
+1.0.1 2026-12-06
+  - Removed upstream Dataverse DOI from DatasetDOI in dataset_description.json (retained in SourceDatasets).
+  - Updated Trigger channel units to n/a across all 37 *_channels.tsv files.
+
 1.0.0 2026-12-06
   - Initial BIDS conversion of all 37 raw Neuroscan Curry .cnt recordings from Harvard Dataverse doi:10.7910/DVN/EG2KJJ (Version 1.0) into lossless float32 BrainVision format (19.56 hours total).
