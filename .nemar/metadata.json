@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jenkins, Michael": {
+      "orcid": "0000-0003-2394-9019",
+      "affiliations": [
+        {
+          "name": "University of Nottingham Malaysia Campus",
+          "identifier": "https://ror.org/04mz9mt17",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/EG2KJJ",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuropsychologia.2025.109334",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001265",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001265",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for \"The error-related negativity and error-related temporal binding: Different predictors of task performance?\"",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.97 GB (76 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw continuous scalp EEG recordings from 37 undergraduate participants performing a modified Eriksen Flanker task combined with action-outcome temporal interval estimation. The data were collected at McMaster University to examine whether the error-related negativity and error-related temporal binding predict task performance differently. Original Neuroscan Curry recordings were converted to BIDS BrainVision format.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuroscan Quik-Cap (34 scalp channels plus M1/M2 mastoids, a horizontal EOG channel and a trigger channel), with an online reference near Cz, impedances below 15 kΩ and no online filters. Participants completed 360 flanker trials in 10 blocks, with feedback delays of 200, 500 or 800 ms and estimation of the action-outcome interval.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "error-related negativity"
+    },
+    {
+      "term": "temporal binding"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "sense of agency"
+    },
+    {
+      "term": "performance monitoring"
+    }
+  ],
+  "source_hash": "a4d77ac20526cbe88cf9d5954106481926300f6fbc3424d18157734ccc1dc38f"
+}
