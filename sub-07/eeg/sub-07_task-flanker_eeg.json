@@ -1,0 +1,21 @@
+{
+  "TaskName": "flanker",
+  "Manufacturer": "Compumedics Neuroscan",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1716.299,
+  "RecordingType": "continuous",
+  "EEGReference": "near Cz (online reference); M1 and M2 recorded for offline re-referencing",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 36,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Modified Eriksen flanker task with action-outcome temporal interval estimation (360 trials across 10 blocks of 36 trials).",
+  "ManufacturersModelName": "Neuroscan Quik-Cap (Curry)",
+  "HardwareFilters": "n/a"
+}

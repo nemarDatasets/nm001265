@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS conversion of all 37 raw Neuroscan Curry .cnt recordings from Harvard Dataverse doi:10.7910/DVN/EG2KJJ (Version 1.0) into lossless float32 BrainVision format (19.56 hours total).

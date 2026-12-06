@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "Zero-padded participant identifier matching the numeric Curry .cnt filename prefix in Harvard Dataverse doi:10.7910/DVN/EG2KJJ v1.0."
+  },
+  "species": {
+    "Description": "Species of the participant (human undergraduate students from McMaster University per Jenkins & Obhi, 2026)."
+  }
+}

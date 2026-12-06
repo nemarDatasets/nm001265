@@ -1,0 +1,27 @@
+{
+  "Name": "Data for \"The error-related negativity and error-related temporal binding: Different predictors of task performance?\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jenkins, Michael"
+  ],
+  "Acknowledgements": "Original raw Neuroscan Curry EEG recordings deposited by Michael Jenkins on Harvard Dataverse (doi:10.7910/DVN/EG2KJJ, Version 1.0) for Jenkins & Obhi (2026), Neuropsychologia (doi:10.1016/j.neuropsychologia.2025.109334). Converted to BIDS BrainVision format for NEMAR archiving.",
+  "HowToAcknowledge": "Please cite the Harvard Dataverse dataset (Jenkins, Michael, doi:10.7910/DVN/EG2KJJ, Version 1.0) and the associated article: Jenkins, M., & Obhi, S. S. (2026). The error-related negativity and error-related temporal binding: Different predictors of task performance? Neuropsychologia, 221, 109334. https://doi.org/10.1016/j.neuropsychologia.2025.109334.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7910/DVN/EG2KJJ",
+    "https://doi.org/10.1016/j.neuropsychologia.2025.109334"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/EG2KJJ",
+      "URL": "https://doi.org/10.7910/DVN/EG2KJJ",
+      "Version": "1.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "All participants provided written informed consent prior to participation, and the study was approved by the McMaster Research Ethics Board."
+  ],
+  "DatasetDOI": "doi:10.7910/DVN/EG2KJJ",
+  "Version": "1.0.0"
+}
